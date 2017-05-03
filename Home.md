@@ -13,15 +13,15 @@ AuGeo combines augmented reality with GIS. Display feature data upon a live came
 8. Optionally click on the overview map (circle) to go back to the map view
 
 # Explore your features
-9. Click pop up once to select
-10. Click pop up twice to see full page view of feature information
+9. Click pop-up once to select
+10. Click pop-up twice to see full page view of feature information
 
 # Learn more about
-11. How to prepare your own [feature services](https://github.com/ArcGIS/AuGeo/wiki/Feature-Services)
-12. Key [terminology](https://github.com/ArcGIS/AuGeo/wiki/Terminology) used in AuGeo
-13. Device [sensors](https://devtopia.esri.com/Melbourne/Horizon/wiki/Sensors) found in common devices
-14. Device [camera parameters](https://devtopia.esri.com/Melbourne/Horizon/wiki/Camera-Parameters)
-15. How to configure AuGeo to work with feature services in Portal for ArcGIS
+- How to prepare your own [feature services](https://github.com/ArcGIS/AuGeo/wiki/Feature-Services)
+- Key [terminology](https://github.com/ArcGIS/AuGeo/wiki/Terminology) used in AuGeo
+- Device [sensors](https://devtopia.esri.com/Melbourne/Horizon/wiki/Sensors) found in common devices
+- Device [camera parameters](https://devtopia.esri.com/Melbourne/Horizon/wiki/Camera-Parameters)
+- How to configure AuGeo to work with feature services in Portal for ArcGIS
 
 
 
