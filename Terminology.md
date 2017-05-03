@@ -5,7 +5,6 @@ This topic describes terminology for use in
  - first person views
  - location views
 
-![hudsensors](https://devtopia.esri.com/storage/user/86/files/6cfd1226-04b6-11e7-9a02-44e9e4149605)
 
 ## Roll
 * Longitudinal axis
