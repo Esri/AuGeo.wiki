@@ -19,6 +19,7 @@ AuGeo combines augmented reality with GIS. Display feature data upon a live came
 # Learn more about
 - How to prepare your own [feature services](https://github.com/ArcGIS/AuGeo/wiki/Feature-Services)
 - Key [terminology](https://github.com/ArcGIS/AuGeo/wiki/Terminology) used in AuGeo
+- How do the [sensors]((https://github.com/ArcGIS/AuGeo/wiki/Sensors) on your device impact the behavior of AuGeo
 - How to configure AuGeo to work with feature services in [Portal for ArcGIS](https://github.com/ArcGIS/AuGeo/wiki/Portal)
 
 
