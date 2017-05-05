@@ -36,7 +36,7 @@ AuGeo does not have a pre-registered App ID in Portal for ArcGIS. Use the follow
 4. Click Register App. The Registered App page displays the App ID.
 5. On the Registered App page, copy the App ID value.
 
-**C. Change the Survey123 App ID**
+**C. Change the AuGeo App ID**
 
 1. Open the ArcGIS Portal Directory admin application and login as a member with administrative privileges. The URL format is:
 
