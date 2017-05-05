@@ -45,6 +45,6 @@ AuGeo does not have a pre-registered App ID in Portal for ArcGIS. Use the follow
 2. Navigate to Home > Security> OAuth > Change App ID.
 3. On the Change App ID page, enter:
   - Current App ID: This is the App ID copied in step 5, Section B.
-  - New App ID: Enter survey123
+  - New App ID: Enter augeo
 
 4. Click Change App ID.
